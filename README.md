@@ -2,12 +2,12 @@
 
 [Conocé el juego y mirá el teaser](https://correntinotrucho.pages.dev/) · [Versiones públicas](https://github.com/BrunowsUS/pyhare-releases/releases)
 
-La [Alpha.2 para Windows de 64 bits](https://github.com/BrunowsUS/pyhare-releases/releases/tag/v0.1.0-alpha.2) está disponible en dos formatos. Elegí uno. Los dos incluyen el mismo juego.
+La [distribución 1.0.1 para Windows de 64 bits](https://github.com/BrunowsUS/pyhare-releases/releases/tag/v1.0.1) está disponible en dos formatos. Elegí uno. Los dos incluyen el mismo juego.
 
-- [ZIP portátil · 344,11 MB](https://github.com/BrunowsUS/pyhare-releases/releases/download/v0.1.0-alpha.2/pyhare-windows-x64.zip). Extraé todo en una carpeta nueva. Abrí PYHARE.exe y dejá PYHARE.pck a su lado.
-- [Instalador · 312,96 MB](https://github.com/BrunowsUS/pyhare-releases/releases/download/v0.1.0-alpha.2/PYHARE-ALPHA-1.0.0-Setup-x64.exe). Ejecutalo desde tu cuenta habitual y seguí las indicaciones.
+- [ZIP portátil · 221,17 MB](https://github.com/BrunowsUS/pyhare-releases/releases/download/v1.0.1/pyhare-windows-x64.zip). Extraé todo en una carpeta nueva. Abrí PYHARE.exe y dejá PYHARE.pck a su lado.
+- [Instalador · 191,52 MB](https://github.com/BrunowsUS/pyhare-releases/releases/download/v1.0.1/PYHARE-1.0.1-Setup-x64.exe). Ejecutalo desde tu cuenta habitual y seguí las indicaciones. Al terminar podés elegir si querés abrir PYHARE.
 
-En el menú del juego vas a ver ALPHA 1.0.0. Las notas de la Alpha.2 incluyen el SHA-256 de cada archivo y las limitaciones conocidas. Esta edición todavía no tiene firma digital. Si Windows o el antivirus bloquea el inicio, mantené las protecciones activas y anotá el mensaje que aparece.
+En el menú del juego vas a ver ALPHA 1.0.0. Las notas de la versión 1.0.1 incluyen el SHA-256 de cada archivo y las limitaciones conocidas. Esta edición todavía no tiene firma digital. Si Windows o el antivirus bloquea el inicio, mantené las protecciones activas y anotá el mensaje que aparece.
 
 ## Problemas conocidos y otras plataformas
 
